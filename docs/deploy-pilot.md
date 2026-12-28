@@ -4,7 +4,7 @@ The app is a **static** Vite build (`dist/`). No server, no API keys in the repo
 
 ## GitHub Pages (included in repo)
 
-This repo ships [`.github/workflows/deploy-pages.yml`](../.github/workflows/deploy-pages.yml). After you push to `main`:
+Copy [`docs/deploy-pages-workflow.yml`](deploy-pages-workflow.yml) to `.github/workflows/deploy-pages.yml`. After you push to `main`:
 
 1. GitHub → **Settings** → **Pages** → Source: **GitHub Actions**.
 2. The workflow publishes `https://<user>.github.io/<repo>/`.
