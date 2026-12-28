@@ -1,0 +1,10 @@
+.DS_Store
+materials-import.config.json
+.env
+.env.*
+*.pem
+node_modules/
+dist/
+.next/
+.venv/
+__pycache__/
